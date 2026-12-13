@@ -1,0 +1,83 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001791 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-Barrel500-1/sub-Barrel500-1_ses-20221107.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-IUEMouse1/sub-IUEMouse1_ses-20220622_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-Barrel300-4/sub-Barrel300-4_ses-20221101_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-IUEMouse2/sub-IUEMouse2_ses-20220711_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-Barrel500-2/sub-Barrel500-2_ses-20221014_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-BarrelST-4/sub-BarrelST-4_ses-20221026_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-IUEMouse3/sub-IUEMouse3_ses-20231101_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-barrel1-20220711-anesthetized/sub-barrel1-20220711-anesthetized_ses-20220711_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-barrel1-20220711-awake/sub-barrel1-20220711-awake_ses-20220711_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-pooled-12neurons-12mice/sub-pooled-12neurons-12mice_ses-20220614_obj-24h46s.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-Barrel300-1/sub-Barrel300-1_ses-20221026_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-pooled-12neurons-12mice/sub-pooled-12neurons-12mice_ses-20220614_obj-bcvsl0.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-pooled-12neurons-12mice/sub-pooled-12neurons-12mice_ses-20220614_obj-ejkwtm.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-pooled-7neurons-7mice/sub-pooled-7neurons-7mice_ses-20220504.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-pooled-5neurons-5mice/sub-pooled-5neurons-5mice_ses-20221012.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-pooled-9neurons-9mice/sub-pooled-9neurons-9mice_ses-20220614.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-pooled-multiple-mice/sub-pooled-multiple-mice_ses-20221014.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-pooled-neurons/sub-pooled-neurons_ses-20221012.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-IUEMouse4/sub-IUEMouse4_ses-20220614_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-IUEMouse2/sub-IUEMouse2_ses-20231101_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-IUEMouse5/sub-IUEMouse5_ses-20231220_image+ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/Barrel500-2_zstack.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/BarrelST-4_zstack.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/Barrel300-1_zstack.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/IUEMouse1_zstack.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/Barrel300-4_zstack.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/IUEMouse3_zstack.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/IUEMouse2_zstack.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/IUEMouse4_zstack.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/IUEMouse5_zstack.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/barrel1_20220711_anesthetized_20220711_1p0iso.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/barrel1_20220711_awake_20220711.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/figure2h_soma_dendrite_correlation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/figure2f_bAP_propagation_amplitude.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/figure2g_bAP_propagation_delay.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/figure2j_dendrite_dendrite_correlation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/figure3d_voltage_correlation.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/figure3i_zscore_traces.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/figure3e_IUEMouse2_20220711.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/Figure1_barrel500_2_20220711.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/figure4ad_history_dependent_bAP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/figure4il_sensory_evoked_bAP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/figure4eh_optogenetic_bAP.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001791/sub-Barrel500-2/sub-barrel500-2_ses-20220711_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 44)
+Registered 44 of 44 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001791 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001791/001791/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001791/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)

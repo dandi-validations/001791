@@ -1,0 +1,77 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:24:39,530 [    INFO] Validating 44 files
+2026-12-13 02:24:48,598 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:24:49,327 [    INFO] [1/44] IUEMouse3_zstack.nwb: 4 issues
+2026-12-13 02:24:49,468 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:24:49,518 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:24:49,777 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:24:49,961 [    INFO] [2/44] figure3d_voltage_correlation.nwb: 4 issues
+2026-12-13 02:24:50,138 [    INFO] [3/44] IUEMouse5_zstack.nwb: 4 issues
+2026-12-13 02:24:50,203 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:24:50,329 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:24:50,436 [    INFO] [4/44] IUEMouse1_zstack.nwb: 4 issues
+2026-12-13 02:24:50,741 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:24:50,789 [    INFO] [5/44] Barrel500-2_zstack.nwb: 4 issues
+2026-12-13 02:24:50,971 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:24:51,085 [    INFO] [6/44] figure3e_IUEMouse2_20220711.nwb: 2 issues
+2026-12-13 02:24:51,503 [    INFO] [7/44] Barrel300-1_zstack.nwb: 4 issues
+2026-12-13 02:24:51,698 [    INFO] [8/44] IUEMouse2_zstack.nwb: 4 issues
+2026-12-13 02:24:51,854 [    INFO] [9/44] figure2h_soma_dendrite_correlation.nwb: 4 issues
+2026-12-13 02:24:52,361 [    INFO] [10/44] figure3i_zscore_traces.nwb: 2 issues
+2026-12-13 02:24:52,613 [    INFO] [11/44] Barrel300-4_zstack.nwb: 4 issues
+2026-12-13 02:24:52,812 [    INFO] [12/44] barrel1_20220711_anesthetized_20220711_1p0iso.nwb: 2 issues
+2026-12-13 02:24:54,157 [    INFO] [13/44] figure2j_dendrite_dendrite_correlation.nwb: 4 issues
+2026-12-13 02:24:54,706 [    INFO] [14/44] BarrelST-4_zstack.nwb: 4 issues
+2026-12-13 02:24:54,784 [    INFO] [15/44] Figure1_barrel500_2_20220711.nwb: 2 issues
+2026-12-13 02:24:54,865 [    INFO] [16/44] figure4ad_history_dependent_bAP.nwb: 3 issues
+2026-12-13 02:24:54,901 [    INFO] [17/44] figure4il_sensory_evoked_bAP.nwb: 5 issues
+2026-12-13 02:24:54,942 [    INFO] [18/44] IUEMouse4_zstack.nwb: 4 issues
+2026-12-13 02:24:56,341 [    INFO] [19/44] figure4eh_optogenetic_bAP.nwb: 112 issues
+2026-12-13 02:24:58,142 [    INFO] [20/44] figure2f_bAP_propagation_amplitude.nwb: 6 issues
+2026-12-13 02:24:58,295 [    INFO] [21/44] figure2g_bAP_propagation_delay.nwb: 6 issues
+2026-12-13 02:24:58,625 [    INFO] [22/44] barrel1_20220711_awake_20220711.nwb: 2 issues
+2026-12-13 02:24:58,786 [    INFO] [23/44] sub-Barrel500-2/sub-barrel500-2_ses-20220711_ophys.nwb: 1 issue
+2026-12-13 02:24:58,892 [    INFO] [24/44] sub-Barrel500-2/sub-Barrel500-2_ses-20221014_image+ophys.nwb: 2 issues
+2026-12-13 02:24:59,063 [    INFO] [25/44] sub-BarrelST-4/sub-BarrelST-4_ses-20221026_image+ophys.nwb: 2 issues
+2026-12-13 02:24:59,113 [    INFO] [26/44] sub-IUEMouse4/sub-IUEMouse4_ses-20220614_image+ophys.nwb: 2 issues
+2026-12-13 02:24:59,117 [    INFO] [27/44] sub-Barrel300-4/sub-Barrel300-4_ses-20221101_image+ophys.nwb: 2 issues
+2026-12-13 02:25:00,302 [    INFO] [28/44] sub-IUEMouse1/sub-IUEMouse1_ses-20220622_image+ophys.nwb: 2 issues
+2026-12-13 02:25:00,424 [    INFO] [29/44] sub-IUEMouse5/sub-IUEMouse5_ses-20231220_image+ophys.nwb: 2 issues
+2026-12-13 02:25:00,694 [    INFO] [30/44] sub-Barrel300-1/sub-Barrel300-1_ses-20221026_image+ophys.nwb: 2 issues
+2026-12-13 02:25:00,950 [    INFO] [31/44] sub-pooled-9neurons-9mice/sub-pooled-9neurons-9mice_ses-20220614.nwb: 2 issues
+2026-12-13 02:25:01,026 [    INFO] [32/44] sub-IUEMouse2/sub-IUEMouse2_ses-20231101_image+ophys.nwb: 2 issues
+2026-12-13 02:25:01,398 [    INFO] [33/44] sub-IUEMouse2/sub-IUEMouse2_ses-20220711_ophys.nwb: OK
+2026-12-13 02:25:01,857 [    INFO] [34/44] sub-pooled-5neurons-5mice/sub-pooled-5neurons-5mice_ses-20221012.nwb: 1 issue
+2026-12-13 02:25:02,093 [    INFO] [35/44] sub-IUEMouse3/sub-IUEMouse3_ses-20231101_image+ophys.nwb: 2 issues
+2026-12-13 02:25:02,253 [    INFO] [36/44] sub-pooled-multiple-mice/sub-pooled-multiple-mice_ses-20221014.nwb: OK
+2026-12-13 02:25:03,945 [    INFO] [37/44] sub-pooled-7neurons-7mice/sub-pooled-7neurons-7mice_ses-20220504.nwb: 2 issues
+2026-12-13 02:25:04,267 [    INFO] [38/44] sub-pooled-12neurons-12mice/sub-pooled-12neurons-12mice_ses-20220614_obj-24h46s.nwb: 4 issues
+2026-12-13 02:25:04,291 [    INFO] [39/44] sub-barrel1-20220711-anesthetized/sub-barrel1-20220711-anesthetized_ses-20220711_ophys.nwb: OK
+2026-12-13 02:25:04,298 [    INFO] [40/44] sub-pooled-12neurons-12mice/sub-pooled-12neurons-12mice_ses-20220614_obj-bcvsl0.nwb: 4 issues
+2026-12-13 02:25:04,398 [    INFO] [41/44] sub-Barrel500-1/sub-Barrel500-1_ses-20221107.nwb: 3 issues
+2026-12-13 02:25:04,418 [    INFO] [42/44] sub-barrel1-20220711-awake/sub-barrel1-20220711-awake_ses-20220711_ophys.nwb: OK
+2026-12-13 02:25:04,434 [    INFO] [43/44] sub-pooled-12neurons-12mice/sub-pooled-12neurons-12mice_ses-20220614_obj-ejkwtm.nwb: 2 issues
+2026-12-13 02:25:07,311 [    INFO] [44/44] sub-pooled-neurons/sub-pooled-neurons_ses-20221012.nwb: 110 issues
+2026-12-13 02:25:08,114 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 381
+By severity:
+  ERROR: 45
+  WARNING: 292
+  INFO: 44
+By validator:
+  nwbinspector: 292
+  dandi: 89
+By standard:
+  N/A: 292
+  DANDI-LAYOUT: 89
+2026-12-13 02:25:08,115 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.24.37Z-3884.log
+2026-12-13 02:25:08,712 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.25.08Z-15117.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
